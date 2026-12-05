@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FromIntanToZie</title>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Fredoka:wght@500;600&display=swap" rel="stylesheet">
+  <!-- Menghubungkan ke file style.css -->
+  <link rel="stylesheet" href="birthdayzie.css" />
+</head>
+<body>
+
+  <!-- 1. HALAMAN AMPLOP -->
+  <section class="envelope-section" id="envelopeSection">
+    <h1 class="intro-title">
+      i have something
+      <span>for you.</span>
+    </h1>
+
+    <div class="envelope-wrapper" id="envelopeTrigger" onclick="openLetter()">
+      <div class="envelope">
+        <div class="envelope-flap"></div>
+        <div class="wax-seal"></div>
+      </div>
+      <div class="tap-hint">↳ tap the envelope to open</div>
+    </div>
+  </section>
+
+  <!-- 2. KONTEN UTAMA (SURAT + TOPLES CATATAN) -->
+  <div class="main-content" id="mainContent">
+    <div class="drip-top"></div>
+
+    <!-- BAGIAN SURAT -->
+    <section class="letter-section">
+      <div class="letter-container">
+        <div class="letter-header">
+          <div class="photo-badge">
+            <div class="party-hat"></div>
+            <div class="avatar-circle">
+              <!-- Ganti src di bawah dengan foto kamu/temanmu -->
+              <img src="profil.jpeg" alt="Foto" />
+            </div>
+          </div>
+          <h2 class="bday-title">HAPPY<br>BIRTHDAY</h2>
+        </div>
+
+        <div class="letter-body">Dear Zie,
+
+Happy birthday! I Hope you feel so loved and celebrated today, because you are! I'm so thank ful to have you in my life - you bring such joy and laughter! May every day feel a little lighter than the last one.
+
+I hope this year holds - new many special things for you- victories + challenges, fun experiences, miraculous provision + growth in your faith, deeper friendships, and much more. 
+
+I want for you to be happy, Whether that happiness  comes in the form of a person, or an object, an exsperience, or another feelings. I want you to be filled with love.
+
+To be honest you are the exstrovert and pervert i ever meet, I love you so much bitch.
+
+Thank you for existing.</div>
+
+        <div class="letter-sign">
+          With love,<br>
+          Intania
+        </div>
+      </div>
+    </section>
+
+    <div class="drip-bottom"></div>
+
+    <!-- BAGIAN TOPLES CATATAN (TANPA JAR SHAKE) -->
+    <section class="notes-section">
+      <h2 class="notes-title">Little notes, just for you</h2>
+      <p class="notes-subtitle">tap them one by one.</p>
+
+      <div class="jar-container">
+        <div class="jar-lid"></div>
+        <div class="jar-neck"></div>
+        <div class="jar-body">
+          <div class="note-chip chip-cream" onclick="showNote('♥', 'Make a Wish!')">♥</div>
+          <div class="note-chip chip-green" onclick="showNote('★', 'I hope you stay around for a long time.')">★</div>
+          <div class="note-chip chip-dark" onclick="showNote('♫', 'HAPPY BIRTHDAY ZIE!')">♫</div>
+          <div class="note-chip chip-green" onclick="showNote('☀', 'I hope beautiful things happen to you.')">☀</div>
+          <div class="note-chip chip-cream" onclick="showNote('✿', 'Looking back on first time we started talking.')">✿</div>
+          <div class="note-chip chip-dark" onclick="showNote('🎁', 'KEEP GOING, SO PROUND OF YOU!')">🎁</div>
+          <div class="note-chip chip-green" onclick="showNote('✉', 'You are enough just as you are.')">✉</div>
+          <div class="note-chip chip-cream" onclick="showNote('☁', 'Its okay to take a break, You are still moving forward')">☁</div>
+        </div>
+      </div>
+    </section>
+     <section class="collage-section">
+  <div class="collage-wrapper">
+    <!-- Bintang Dekorasi -->
+    <span class="star star-1">★</span>
+    <span class="star star-2">★</span>
+    <span class="star star-3">★</span>
+
+    <!-- Teks Kiri Atas -->
+    <div class="top-quote">
+      <div>HAPPY</div>
+      <div class="justified-line">
+        <span>BIRTHDAY</span>
+      </div>
+      <div>ZIE!</div>
+    </div>
+
+    <!-- Grid Tangga 4 Baris x 4 Kolom -->
+    <div class="stair-grid">
+      <!-- BARIS 1 -->
+      <div class="cell"></div>
+      <div class="cell"></div>
+      <div class="cell"><span class="step-number">(1)</span></div>
+      <div class="cell">
+        <img src="foto1.jpeg" alt="Foto 1" />
+      </div>
+
+      <!-- BARIS 2 -->
+      <div class="cell"></div>
+      <div class="cell"><span class="step-number">(2)</span></div>
+      <div class="cell">
+        <img src="foto 2.jpeg" alt="Foto 2" />
+      </div>
+      <div class="cell">
+        <img src="foto 3.jpg" alt="Foto 3" />
+      </div>
+
+      <!-- BARIS 3 -->
+      <div class="cell"><span class="step-number">(3)</span></div>
+      <div class="cell">
+        <img src="foto 4.jpg" alt="Foto 4" />
+      </div>
+      <div class="cell">
+        <img src="foto 5.jpg" alt="Foto 5" />
+      </div>
+      <div class="cell">
+        <img src="foto 6.jpg" alt="Foto 6" />
+      </div>
+
+      <!-- BARIS 4 -->
+      <div class="cell">
+        <span class="step-number" style="left: -34px; right: auto;">(4)</span>
+        <img src="foto 7.jpeg" alt="Foto 7" />
+      </div>
+      <div class="cell">
+        <img src="foto 8.jpeg" alt="Foto 8" />
+      </div>
+      <div class="cell">
+        <img src="foto 9.jpg" alt="Foto 9" />
+      </div>
+      <div class="cell">
+        <img src="foto 10.jpeg" alt="Foto 10" />
+      </div>
+    </div>
+    <!-- Teks Bawah -->
+    <div class="bottom-quote-container">
+      <span class="inline-star">★</span>
+      <p class="bottom-quote">Today and every day, wishing only the best for you.</p>
+      <span class="inline-star right">★</span>
+    </div>
+  </div>
+  </div>
+</section>
+  <!-- POPUP MODAL CATATAN -->
+  <div class="modal-overlay" id="noteModal" onclick="closeModal(event)">
+    <div class="modal-card">
+      <div class="modal-icon" id="modalIcon">♥</div>
+      <p class="modal-text" id="modalText">Pesan catatan di sini.</p>
+      <button class="modal-close" onclick="forceCloseModal()">Tutup</button>
+    </div>
+  </div>
+
+  <!-- MINI MUSIC PLAYER -->
+  <div class="music-pill">
+    <div class="music-disc">♪</div>
+    <div class="music-info">
+      <strong>Birthday Song</strong>
+      <span>for you</span>
+    </div>
+    <button class="music-btn" id="playBtn" onclick="toggleMusic()">▶</button>
+    <!-- Ganti src dengan file mp3 lagu -->
+    <audio id="bgMusic" loop>
+      <source src="AUDIO1.mpeg" type="audio/mpeg" />
+    </audio>
+  </div>
+
+  <script>
+    function openLetter() {
+      const trigger = document.getElementById('envelopeTrigger');
+      const main = document.getElementById('mainContent');
+      trigger.classList.add('open');
+
+      setTimeout(() => {
+        main.classList.add('show');
+        main.scrollIntoView({ behavior: 'smooth' });
+      }, 450);
+    }
+
+    function showNote(icon, text) {
+      document.getElementById('modalIcon').textContent = icon;
+      document.getElementById('modalText').textContent = text;
+      document.getElementById('noteModal').classList.add('active');
+    }
+
+    function closeModal(event) {
+      if (event.target.id === 'noteModal') {
+        forceCloseModal();
+      }
+    }
+
+    function forceCloseModal() {
+      document.getElementById('noteModal').classList.remove('active');
+    }
+
+    function toggleMusic() {
+      const audio = document.getElementById('bgMusic');
+      const btn = document.getElementById('playBtn');
+      if (audio.paused) {
+        audio.play().catch(() => {});
+        btn.textContent = '❚❚';
+      } else {
+        audio.pause();
+        btn.textContent = '▶';
+      }
+    }
+
+  </script>
+</body>
+</html>
